@@ -1,4 +1,6 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.jpg" alt="Profile Banner" width="100%" />
+</p>## Hi there 👋
 
 <!--
 **ayushsemwal-png/ayushsemwal-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
